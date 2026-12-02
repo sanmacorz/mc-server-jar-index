@@ -5,6 +5,7 @@ _Generated automatically. Not all versions include official server jars._
 
 | Version | Type | SHA-1 Hash (Official) | Official Jar |
 | :--- | :--- | :--- | :--- |
+| 26.4-pre-3 | snapshot | `c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1` | [Download](https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar) |
 | 26.4-pre-2 | snapshot | `63feac922579f0c3e0081bf1c41613de8feb5db9` | [Download](https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar) |
 | 26.4-pre-1 | snapshot | `7ade6b7bb19a6ffbc3185c9227ab1871bf17e00e` | [Download](https://piston-data.mojang.com/v1/objects/7ade6b7bb19a6ffbc3185c9227ab1871bf17e00e/server.jar) |
 | 26.4-snapshot-10 | snapshot | `d713516162441e0961e1ccfb85d8feeb01b50fd6` | [Download](https://piston-data.mojang.com/v1/objects/d713516162441e0961e1ccfb85d8feeb01b50fd6/server.jar) |
@@ -824,8 +825,8 @@ _Generated automatically. Not all versions include official server jars._
 | 13w38b | snapshot | `82588f79a6a61c4c4289a9dc60b7b7b3fedaead9` | [Download](https://launcher.mojang.com/v1/objects/82588f79a6a61c4c4289a9dc60b7b7b3fedaead9/server.jar) |
 | 13w38a | snapshot | `627585cdb9386e7f05cdfb8f092e5a303d4fd5f3` | [Download](https://launcher.mojang.com/v1/objects/627585cdb9386e7f05cdfb8f092e5a303d4fd5f3/server.jar) |
 | 1.6.4 | release | `050f93c1f3fe9e2052398f7bd6aca10c63d64a87` | [Download](https://launcher.mojang.com/v1/objects/050f93c1f3fe9e2052398f7bd6aca10c63d64a87/server.jar) |
-| 1.6.3 | snapshot | `5a4c69bdf7c4a9aa9580096805d8497ba7721e05` | [Download](https://launcher.mojang.com/v1/objects/5a4c69bdf7c4a9aa9580096805d8497ba7721e05/server.jar) |
 | 13w37b | snapshot | `f6322a6791bbeabac94cbaa1cf9b779ad88b120f` | [Download](https://launcher.mojang.com/v1/objects/f6322a6791bbeabac94cbaa1cf9b779ad88b120f/server.jar) |
+| 1.6.3 | snapshot | `5a4c69bdf7c4a9aa9580096805d8497ba7721e05` | [Download](https://launcher.mojang.com/v1/objects/5a4c69bdf7c4a9aa9580096805d8497ba7721e05/server.jar) |
 | 13w37a | snapshot | `c3d3d936394b35f20b871b140f5a8e6079822e51` | [Download](https://launcher.mojang.com/v1/objects/c3d3d936394b35f20b871b140f5a8e6079822e51/server.jar) |
 | 13w36b | snapshot | `2b6cdcd2df82ca8f04c1c2c7d77faf4cd25151ea` | [Download](https://launcher.mojang.com/v1/objects/2b6cdcd2df82ca8f04c1c2c7d77faf4cd25151ea/server.jar) |
 | 13w36a | snapshot | `8453f031175bac1a92db000befd14f70c8df8fb7` | [Download](https://launcher.mojang.com/v1/objects/8453f031175bac1a92db000befd14f70c8df8fb7/server.jar) |
@@ -854,8 +855,8 @@ _Generated automatically. Not all versions include official server jars._
 | 1.5.1 | release | `d07c71ee2767dabb79fb32dad8162e1b854d5324` | [Download](https://launcher.mojang.com/v1/objects/d07c71ee2767dabb79fb32dad8162e1b854d5324/server.jar) |
 | 1.5 | snapshot | `aedad5159ef56d69c5bcf77ed141f53430af43c3` | [Download](https://launcher.mojang.com/v1/objects/aedad5159ef56d69c5bcf77ed141f53430af43c3/server.jar) |
 | 1.4.7 | release | `2f0ec8efddd2f2c674c77be9ddb370b727dec676` | [Download](https://launcher.mojang.com/v1/objects/2f0ec8efddd2f2c674c77be9ddb370b727dec676/server.jar) |
-| 1.4.6 | release | `a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c` | [Download](https://launcher.mojang.com/v1/objects/a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c/server.jar) |
 | 1.4.5 | release | `c12fd88a8233d2c517dbc8196ba2ae855f4d36ea` | [Download](https://launcher.mojang.com/v1/objects/c12fd88a8233d2c517dbc8196ba2ae855f4d36ea/server.jar) |
+| 1.4.6 | release | `a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c` | [Download](https://launcher.mojang.com/v1/objects/a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c/server.jar) |
 | 1.4.4 | release | `4215dcadb706508bf9d6d64209a0080b9cee9e71` | [Download](https://launcher.mojang.com/v1/objects/4215dcadb706508bf9d6d64209a0080b9cee9e71/server.jar) |
 | 1.4.3 | snapshot | `9be68adf6e80721975df12f2445fa24617328d18` | [Download](https://launcher.mojang.com/v1/objects/9be68adf6e80721975df12f2445fa24617328d18/server.jar) |
 | 1.4.2 | release | `5be700523a729bb78ef99206fb480a63dcd09825` | [Download](https://launcher.mojang.com/v1/objects/5be700523a729bb78ef99206fb480a63dcd09825/server.jar) |
