@@ -5,6 +5,7 @@ _Generated automatically. Not all versions include official server jars._
 
 | Version | Type | SHA-1 Hash (Official) | Official Jar |
 | :--- | :--- | :--- | :--- |
+| 26.4.1 | release | `20079a472e74225dc17f924ae69eb7710b372f58` | [Download](https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar) |
 | 26.4.1-rc-4 | snapshot | `a578f59b371ed00ae01fb0e32b64928e2339b673` | [Download](https://piston-data.mojang.com/v1/objects/a578f59b371ed00ae01fb0e32b64928e2339b673/server.jar) |
 | 26.4.1-rc-3 | snapshot | `ba9564c1d7e6599a534629a2c853dd07d1235bcb` | [Download](https://piston-data.mojang.com/v1/objects/ba9564c1d7e6599a534629a2c853dd07d1235bcb/server.jar) |
 | 26.4.1-rc-2 | snapshot | `72db0082fc470512032e6e8da67d56a2b3fee517` | [Download](https://piston-data.mojang.com/v1/objects/72db0082fc470512032e6e8da67d56a2b3fee517/server.jar) |
